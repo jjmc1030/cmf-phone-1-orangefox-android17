@@ -1,0 +1,6 @@
+{
+  "manifest": "57c0eb5f6bba9474940d4009cb54388af89ad716",
+  "bootable/recovery": "39d5a53cea572de18dbbfe0de0e19081287e4d20",
+  "vendor/recovery": "1998cfcaca9bb247ea20d587e565676faa281de9",
+  "cmf": "42842fb72d9c04f155cda792a7cdf9eeedbcc512"
+}

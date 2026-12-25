@@ -1,0 +1,12 @@
+*.img
+*.zip
+*.tar.gz
+*.lz4
+*.log
+*.pem
+*.pk8
+__pycache__/
+*.pyc
+*.test
+/work/
+/outputs/
